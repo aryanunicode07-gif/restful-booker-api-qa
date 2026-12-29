@@ -1,0 +1,24 @@
+[
+  {
+    "firstname": "Aryan",
+    "lastname": "Patel",
+    "totalprice": 1500,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-12-29",
+      "checkout": "2027-01-02"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  {
+    "firstname": "Riya",
+    "lastname": "Shah",
+    "totalprice": 2400,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2027-01-10",
+      "checkout": "2027-01-14"
+    },
+    "additionalneeds": "Late Checkout"
+  }
+]
